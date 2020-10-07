@@ -18,7 +18,7 @@ COMMAND=python3
 ```
 Create a main.py file
 ```
-cat "print('hello, world')" > main.py
+echo "print('hello, world')" > main.py
 ```
 Install the cli
 ```
