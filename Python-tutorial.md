@@ -4,6 +4,7 @@ This tutorial describes how to create a cli with python.
 Follow these steps
 ```
 mkdir my_project
+cd my_project
 ```
 Create a `.smash`file
 ```
